@@ -7,5 +7,3 @@ CREATE TABLE IF NOT EXISTS users (
     password_hash VARCHAR(500) NOT NULL,
     role role_type NOT NULL DEFAULT 'CLIENT' 
 );
-
-DROP TYPE role_type;
