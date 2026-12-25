@@ -1,3 +1,4 @@
+-- Active: 1797901198038@@127.0.0.1@5433@agendamentos_test
 CREATE TYPE role_type AS ENUM ('CLIENT', 'ADMIN', 'OWNER');
 
 CREATE TABLE IF NOT EXISTS users (
